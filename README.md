@@ -41,3 +41,19 @@ _MYSQL- data cleaning, transformation and exploratory analysis
 -Electronic check payment has the highest churn among payment methods
 -Fiber optic customers churn more than DSL customers
 -Higher monthly charges are associated with higer churn
+
+## Recommendations
+-Encourage month-to-month customers to switch to 1-year or 2-year contracts with discounts
+-Offer onboarding support and welcome offers foe new customers in their first 12 months
+-Bundle Tech Support and Online Security with internet plans
+-Encourage customers using Electronic check to switch automtic payment methods
+-Review pricing for Fiber optic plans and improve service quality
+-Create retention offers for high monthly charge customers
+
+## Project Files
+- `README.md` - Project documentation
+- `Telco-Churn-Dashboard.xlsx` - Excel dashboard with charts and KPIS
+-  SQL queries used for analysis (to be added)
+
+## Conclusion
+This project shows that contract type, tenure, payment method and add-on services are the strongest drivers of churn. By targeting moth-to-month, new and high- paying customers with better support and contact incentives, Telco can significantly reduce churn.
