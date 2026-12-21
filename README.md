@@ -15,3 +15,29 @@ In this dataset, the churn column shows whether a customer has left or stayed wi
 - Examine how monthly charges relate to churn
 - Create an Excel dashboard to visualize the findings
 - Provide recommendations to reduce churn
+
+##Dataset
+-Source: Telco Customer Churn dataset(kaggle)
+-Rows: 7,043 Customers
+-Columns: 21 (demographics, services, account and billing information)
+-Target column: Churn (Yes / No)
+
+## Tools Used
+_MYSQL- data cleaning, transformation and exploratory analysis
+-Microsoft Excel- dashboard, charts and visualization
+-GitHub- documentation and version control
+
+## Data Cleaning
+-Removed duplicate customer IDs
+-Fixed blank values in TotalCharges and converted it to numeric
+-Standardized Yes/No values in churn and service columns
+-Checked for missing values and inconsistent entries
+
+##Key Findings
+-Overall churn rate: 26.5% (1,869 out of7,043 customers churned)
+-Month-to-month contract customers churn the most (42.7%)
+-New customer with tenure 0-12 months have the highest churn
+-Customers without TECH Support and Online Security churn more 
+-Electronic check payment has the highest churn among payment methods
+-Fiber optic customers churn more than DSL customers
+-Higher monthly charges are associated with higer churn
