@@ -53,7 +53,7 @@ _MYSQL- data cleaning, transformation and exploratory analysis
 ## Project Files
 - `README.md` - Project documentation
 - `Telco-Churn-Dashboard.xlsx` - Excel dashboard with charts and KPIS
--  SQL queries used for analysis (to be added)
+-  [telco_churn_analysis.sql](telco_churn_analysis.sql) - SQL queries used for analysis
 
 ## Conclusion
 This project shows that contract type, tenure, payment method and add-on services are the strongest drivers of churn. By targeting moth-to-month, new and high- paying customers with better support and contact incentives, Telco can significantly reduce churn.
