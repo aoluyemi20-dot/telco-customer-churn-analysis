@@ -1,3 +1,5 @@
+![Dashboard](dashboard.png)
+
 ![Banner](IMG_5337.jpeg)
 
 # telco-customer-churn-analysis
