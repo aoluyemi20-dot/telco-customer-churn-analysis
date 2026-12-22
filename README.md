@@ -1,5 +1,9 @@
 ![SQL 1](sql-1.png)
-
+![SQL 2](sql-2.png)
+![SQL 3](sql-3.png)
+![SQL 4](sql-4.png)
+![SQL 5](sql-5.png)
+![SQL 6](sql-6.png)
 ![Dashboard](dashboard.png)
 
 ![Banner](IMG_5337.jpeg)
