@@ -27,7 +27,7 @@ In this dataset, the churn column shows whether a customer has left or stayed wi
 - Provide recommendations to reduce churn
 
 ##Dataset
--Source: Telco Customer Churn dataset(kaggle)
+-Source: [Telco Customer Churn dataset on kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 -Rows: 7,043 Customers
 -Columns: 21 (demographics, services, account and billing information)
 -Target column: Churn (Yes / No)
@@ -61,8 +61,8 @@ _MYSQL- data cleaning, transformation and exploratory analysis
 -Create retention offers for high monthly charge customers
 
 ## Project Files
-- `README.md` - Project documentation
-- `Telco-Churn-Dashboard.xlsx` - Excel dashboard with charts and KPIS
+- [README.md](README.md) - project documentation
+- [Telco-Churn-Dashboard.xlsx](Telco-churn-Dashboard.xlsx) - Excel dashboard with charts and KPIS
 -  [telco_churn_analysis.sql](telco_churn_analysis.sql) - SQL queries used for analysis
 
 ## Conclusion
