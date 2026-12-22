@@ -1,15 +1,6 @@
-![SQL 1](sql-1.png)
-![SQL 2](sql-2.png)
-![SQL 3](sql-3.png)
-![SQL 4](sql-4.png)
-![SQL 5](sql-5.png)
-![SQL 6](sql-6.png)
-![Dashboard](dashboard.png)
-
-![Banner](IMG_5337.jpeg)
-
 # telco-customer-churn-analysis
 End-to-end Telco Customer Churn Analysis using MySQL for data cleaning, transformation and exploratory analysis, with an interactive Microsoft Excel dashboard for visualization and business insights.
+
 ![Banner](IMG_5337.jpeg)
 
 ## Introduction
@@ -34,8 +25,15 @@ In this dataset, the churn column shows whether a customer has left or stayed wi
 -Target column: Churn (Yes / No)
 
 ## Tools Used
-_MYSQL- data cleaning, transformation and exploratory analysis
+_MYSQL- data cleaning, transformation and exploratory analysis![SQL 1](sql-1.png)
+![SQL 2](sql-2.png)
+![SQL 3](sql-3.png)
+![SQL 4](sql-4.png)
+![SQL 5](sql-5.png)
+![SQL 6](sql-6.png)
+
 -Microsoft Excel- dashboard, charts and visualization
+![Dashboard](dashboard.png)
 -GitHub- documentation and version control
 
 ## Data Cleaning
