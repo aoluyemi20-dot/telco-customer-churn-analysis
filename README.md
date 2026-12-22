@@ -1,3 +1,5 @@
+.sql-1.png
+
 ![Dashboard](dashboard.png)
 
 ![Banner](IMG_5337.jpeg)
