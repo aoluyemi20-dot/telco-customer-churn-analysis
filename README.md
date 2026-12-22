@@ -1,4 +1,4 @@
-.sql-1.png
+sql-1.png
 
 ![Dashboard](dashboard.png)
 
